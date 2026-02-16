@@ -1,50 +1,29 @@
-# Welcome to your Expo app 👋
+# Solar Solution Mobile App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Overview
+This is a mobile application designed for solar site survey and system planning. It helps collect customer data, calculate solar requirements, and generate structured survey reports.
 
-## Get started
+## Features
+- Step-by-step solar survey workflow
+- Customer and site information collection
+- Electrical and roof details input
+- Solar system calculation
+- Structured review and data storage
+- Clean UI for field usage
 
-1. Install dependencies
+## Tech Stack
+- React Native / Expo
+- TypeScript
+- Context API / Local Storage
+- Mobile-first UI
 
-   ```bash
-   npm install
-   ```
+## Screenshots
+See the /screenshots folder for app preview.
 
-2. Start the app
+## Use Case
+Used by solar technicians and surveyors to collect structured on-site data and plan solar installations efficiently.
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Author
+Full Stack App Developer  
+Android | iOS | Backend | Admin Panel  
+Freelance Developer
